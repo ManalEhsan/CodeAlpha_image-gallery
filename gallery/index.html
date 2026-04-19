@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Professional Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>My Gallery</h1>
+
+<!-- FILTER BUTTONS -->
+<div class="filters">
+  <button onclick="filterSelection('all')">All</button>
+  <button onclick="filterSelection('nature')">Nature</button>
+  <button onclick="filterSelection('city')">City</button>
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+
+  <div class="card nature">
+    <img src="img1.jpg" onclick="openLightbox(0)">
+    <div class="overlay">Mountain</div>
+  </div>
+
+  <div class="card city">
+    <img src="img2.jpg" onclick="openLightbox(1)">
+    <div class="overlay">City Lights</div>
+  </div>
+
+  <div class="card nature">
+    <img src="img3.jpg" onclick="openLightbox(2)">
+    <div class="overlay">Forest</div>
+  </div>
+
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <span class="close" onclick="closeLightbox()">×</span>
+  <span class="prev" onclick="changeImage(-1)">❮</span>
+  <img id="lightbox-img">
+  <span class="next" onclick="changeImage(1)">❯</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
